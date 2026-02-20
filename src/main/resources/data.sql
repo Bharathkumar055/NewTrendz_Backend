@@ -1,0 +1,2 @@
+insert into products (price,product_name)values(599.99,'Smart Phone'),(1299.99,'laptop'),(399.99,'Gaming Console');
+insert into reviews(rating,review_content,product_id) values(5,'Great Battery life',1),(3,'lags sometimes',1),(4,'perfect for my daily tasks',2),(4,'bit pricey,but worth it',2),(5,'awesome gaming experience',3),(4,'needs more exclusive games',3);             
